@@ -1,0 +1,14 @@
+[
+    {
+        "ID": 7545,
+        "Nome": "Misa",
+        "Setor": "seco",
+        "Cargo": "Lider Turno Produção"
+    },
+    {
+        "ID": 1026,
+        "Nome": "Carlos",
+        "Setor": "seco",
+        "Cargo": "Operador"
+    }
+]
